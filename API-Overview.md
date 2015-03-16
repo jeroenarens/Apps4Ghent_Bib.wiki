@@ -61,17 +61,17 @@ Secondly, for every item a `borrowings` field is provided that returns a list of
 * `limit` (WIP): Limits the number of results returned
 * TODO: ordering
 
-### Borrowed Items borrowings (WIP)
+### Borrowed Items borrowings
 Because we sometimes don't need to know the actual items that were borrowed, you can also fetch a list of borrowings containing the following fields:
 following fields:
 * `from_library`: Contains an identifier of the library from which an item was borrowed
 * `to_sector`: Identifier of the sector to which an item was send when borrowed (eg: the sector of the house of the borrower of the book)
 * `borrowing_count`: The number of times a borrowing happened from `from_library` to `to_sector`
 
+**URL** `/api/v1/borrowed-items/borrowings`
+
 **Parameters**
 * The same list of parameters as for the _Borrowed Items_ applies.
-
-**URL** `/api/v1/borrowed-items/borrowings`
 
 ### Borrowing counts (WIP)
 Sometimes we're only interested in the actual number of borrowings that happened, in this case the following URL can be used:
