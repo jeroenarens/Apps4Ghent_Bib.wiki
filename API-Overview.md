@@ -68,7 +68,7 @@ following fields:
 * `to_sector`: Identifier of the sector to which an item was send when borrowed (eg: the sector of the house of the borrower of the book)
 * `borrowing_count`: The number of times a borrowing happened from `from_library` to `to_sector`
 
-** Parameters**
+**Parameters**
 * The same list of parameters as for the _Borrowed Items_ applies.
 
 **URL** `/api/v1/borrowed-items/borrowings`
