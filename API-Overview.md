@@ -41,3 +41,17 @@ A _Borrowing_ records data about a _Borrower_ who reserved an _ItemCopy_ from th
 
 * **List all reservations** `/api/v1/reservations`
 * **View borrowing with id _43_** `/api/v1/reservations/43`
+
+## More advanced querying (used by frontend)
+In order to keep the amount of processing minimal on the frontend, also some specific API calls are provided that don't simply dump the data from the database but actually do something with it.
+
+### Borrowed Items 
+_Borrowed Items_ will only return _Item_S that were at least borrowed once. To make it easier for the frontend, lots of querying parameters will be provided.
+
+**URL** `/api/v1/borrowed-items`
+**Parameters**
+* `from_date`: A date field in the `YYYY-MM-DD` format. When provided, only items that were borrowed from that day onward will be returned.
+* `until_date`: A date field in the `YYYY-MM-DD` format. When provided, only items that were borrowed before (and including) the given day will be returned.
+* `limit` (WIP): Limits the number of results returned
+* TODO: ordering
+
