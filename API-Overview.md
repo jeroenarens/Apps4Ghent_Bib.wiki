@@ -72,7 +72,7 @@ Because we sometimes don't need to know the actual items that were borrowed, you
 **Parameters**
 * The same list of parameters as for the _Borrowed Items_ applies.
 
-### Borrowing counts (WIP)
+### Borrowing counts
 Sometimes we're only interested in the actual number of borrowings that happened, in this case the following URL can be used:
 
 **URL**: `/api/v1/borrowed-items/borrowings/count`
