@@ -49,6 +49,7 @@ In order to keep the amount of processing minimal on the frontend, also some spe
 _Borrowed Items_ will only return _Item_S that were at least borrowed once. To make it easier for the frontend, lots of querying parameters will be provided.
 
 **URL** `/api/v1/borrowed-items`
+
 **Parameters**
 * `from_date`: A date field in the `YYYY-MM-DD` format. When provided, only items that were borrowed from that day onward will be returned.
 * `until_date`: A date field in the `YYYY-MM-DD` format. When provided, only items that were borrowed before (and including) the given day will be returned.
