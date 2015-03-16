@@ -1,0 +1,43 @@
+# API Overview
+
+## Root URL
+All API methods are prefixed by the following url:
+`http://honegger.elis.ugent.be/api/v1/`
+Where `v1` indicates the current version of the API, to support future changes and deprecation without breaking existing external services.
+
+
+## Basic querying
+To support a broad range of applications, you can do simple queries that simply return all the resources in the database, or view specific details of a single resource.
+
+To access a list of the resources, simply use a url without any identifier at the end, such as `/api/v1/items`.
+To access individual items, append the identifier (eg bid in case of Borrowings) at the end of the URL:  `/api/v1/borrowings/1`
+
+### Items
+Items contain descriptions that the library can lend (such as books).
+
+* **List all items** `/api/v1/items`
+* **View item with BB_number _10973629AHG_** `/api/v1/items/10973629AHG`
+
+### Item Copies
+Item copies are a physical representation of an Item, such as a physical books.
+
+* **List all item copies** `/api/v1/item-copies`
+* **View item copy with barcode _029836291010_** `/api/v1/item-copies/029836291010`
+
+### Borrowers
+Borrowers are (anonymised) representations of people who borrow a book.
+
+* **List all borrowers** `/api/v1/borrowers`
+* **View borrower with id _13_** `/api/v1/borrowers/13`
+
+### Borrowings
+A _Borrowing_ records data about a _Borrower_ borrowing an _ItemCopy_ from the library.
+
+* **List all borrowings** `/api/v1/borrowings`
+* **View borrowing with bid _23_** `/api/v1/borrowers/23`
+
+### Reservations
+A _Borrowing_ records data about a _Borrower_ who reserved an _ItemCopy_ from the library.
+
+* **List all reservations** `/api/v1/reservations`
+* **View borrowing with id _43_** `/api/v1/reservations/43`
