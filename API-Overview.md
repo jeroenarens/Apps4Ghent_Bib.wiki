@@ -48,6 +48,11 @@ In order to keep the amount of processing minimal on the frontend, also some spe
 ### Borrowed Items 
 _Borrowed Items_ will only return _Item_S that were at least borrowed once. To make it easier for the frontend, lots of querying parameters will be provided.
 
+Secondly, for every item a `borrowings` field is provided that returns a list of `Borrowing`S containing the following fields:
+* `from_library`: Contains an identifier of the library from which this book was borrowed
+* `to_sector`: Identifier of the sector to which the book was send when borrowed (eg: the sector of the house of the borrower of the book)
+* `borrowing_count`: The number of times a borrowing happened for the given item from `from_library` to `to_sector`
+
 **URL** `/api/v1/borrowed-items`
 
 **Parameters**
@@ -56,3 +61,11 @@ _Borrowed Items_ will only return _Item_S that were at least borrowed once. To m
 * `limit` (WIP): Limits the number of results returned
 * TODO: ordering
 
+### Borrowed Items borrowings (WIP)
+Because we sometimes don't need to know the actual items that were borrowed, you can also fetch a list of borrowings containing the following fields:
+following fields:
+* `from_library`: Contains an identifier of the library from which an item was borrowed
+* `to_sector`: Identifier of the sector to which an item was send when borrowed (eg: the sector of the house of the borrower of the book)
+* `borrowing_count`: The number of times a borrowing happened from `from_library` to `to_sector`
+
+**URL** `/api/v1/borrowed-items/borrowings`
