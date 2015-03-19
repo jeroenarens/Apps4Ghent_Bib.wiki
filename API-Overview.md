@@ -12,6 +12,12 @@ To support a broad range of applications, you can do simple queries that simply 
 To access a list of the resources, simply use a url without any identifier at the end, such as `/api/v1/items`.
 To access individual items, append the identifier (eg bid in case of Borrowings) at the end of the URL:  `/api/v1/borrowings/1`
 
+Most calls support a range of parameters, a list of parameters that are applicable to most calls is given below. Specific parameters for specific calls are documented under the section of each resource.
+
+**Global parameters**
+* `page_size`: Splits the results up into pages of size `page_size`. Note that **pagination is enabled by default** and the default page_size is set to 100.
+* `page`: In combination with `page_size` this returns the page that should be returned. Note that pages are counted from 0 and when a non-existing page is specified, no results will be returned. In case this parameter is not specified, page 0 is returned.
+
 ### Items
 Items contain descriptions that the library can lend (such as books).
 
