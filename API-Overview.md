@@ -65,7 +65,7 @@ Secondly, for every item a `borrowings` field is provided that returns a list of
 * `from_date`: A date field in the `YYYY-MM-DD` format. When provided, only items that were borrowed from that day onward will be returned.
 * `until_date`: A date field in the `YYYY-MM-DD` format. When provided, only items that were borrowed before (and including) the given day will be returned.
 * `sector`: When given an id of a sector, only borrowings that move to the given sector will be returned.
-* *TODO*: ordering, limit
+* *TODO*: ordering
 
 ### Borrowed Items borrowings
 Because we sometimes don't need to know the actual items that were borrowed, you can also fetch a list of borrowings containing the following fields:
