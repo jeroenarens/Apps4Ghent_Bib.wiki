@@ -35,16 +35,16 @@ Our original input files are, povided in the folder `original_data`:
 For the commands in R and how to run a script I refer to [R project](http://www.r-project.org/).
 Or a visual tool can be used like RStudio.
 
+About the R script itself.
 In the first phase we load  and combine all necessary .csv files into dataframes and format the column headers by using the dimension (class) they belong to(e.g. Boek.BBnr).
 
-Second, we remove dangling foreign keys from all the dataframes.
-
-The third phase we remove all duplicate rows from dataframe by using the primary key.
+Second, we remove dangling foreign keys and duplicate rows from the dataframes by using their respective primary key.
 
 In the last phase we double check all constraints to import in the database. Unique primary keys, no dangling foreign keys. And save all dataframes in corresponding .csv files.
 
 # The resulting Table scheme is
 
+The output .csv files are saved in folder _cleaned_data_
 **Name: Boeken**
 Primary Key: Boek.BBnr<br />
 Foreign Keys: /<br />
