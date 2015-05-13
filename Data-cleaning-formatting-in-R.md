@@ -1,7 +1,7 @@
 
 # Input
 
-Our original input files are, povided in the folder `original_data`:
+Our original input files are povided in the folder `original_data`:
 * beschrijvingPIPE-utf8.csv (the original had an exotic encoding originating from an excel export)
 * bibliotheekuitleningen.csv
 * exemplaren.csv
