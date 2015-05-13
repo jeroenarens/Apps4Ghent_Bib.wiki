@@ -31,21 +31,36 @@ Our original input files are, povided in the folder `original_data`:
 * verwijderdeexemplaren.csv
 * wijken.csv
 
+#Summary of R script
+To run an R script there's plenty information on the web.
+For example: _http://cran.r-project.org/doc/contrib/Lemon-kickstart/kr_scrpt.html_
+_what it does_
+
 # The resulting Table scheme is
 
-**Name: Boeken**\n
-Primary Key: Boek.BBnr\n
-Foreign Keys: \n
-
-Output Filename: boeken.csv
-
-**Name: Exemplaren**
-Primary Key: Exemplaren.id
-Foreign Keys: 
-Output Filename: exemplaren.csv
+**Name: Boeken**
+Primary Key: Boek.BBnr<br />
+Foreign Keys: /<br />
+Output Filename: boeken.csv<br />
 
 **Name: Exemplaren**
-Primary Key: Exemplaren.id
-Foreign Keys: 
-Output Filename: exemplaren.csv
+Primary Key: Exemplaren.id<br />
+Foreign Keys: Boek.BBnr<br />
+Output Filename: exemplaren.csv<br />
 
+**Name: Leners**
+Primary Key: Leners.id<br />
+Foreign Keys: wijk.cartodb_id<br />
+Output Filename: leners.csv<br />
+
+**Name: Ontleningen**
+Primary Key: Ontlening.id<br />
+Foreign Keys: <br />
+* Leners.id
+* Exemplaren.id
+Output Filename: ontleningen.csv<br />
+
+**Name: Wijken**
+Primary Key: wijken.cartodb_id<br />
+Foreign Keys: /<br />
+Output Filename: wijken.csv<br />
