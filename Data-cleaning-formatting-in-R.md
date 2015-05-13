@@ -35,10 +35,8 @@ Our original input files are povided in the folder `original_data`:
 For the commands in R and how to run a script I refer to [R project](http://www.r-project.org/).
 Or a visual tool can be used like RStudio.
 
-About the R script itself, `bibdataclean.R`.
-In the first phase we load  and combine all necessary .csv files into dataframes and format the column headers by using the dimension (class) they belong to(e.g. Boek.BBnr).<br />
-Second, we remove dangling foreign keys and duplicate rows from the dataframes by using their respective primary key.<br />
-In the last phase we double check all constraints to import in the database. Unique primary keys, no dangling foreign keys. And save all dataframes in corresponding .csv files.
+About the R script itself, `bibdataclean.R`.<br />
+In the first phase we load  and combine all necessary .csv files into dataframes and format the column headers by using the dimension (class) they belong to(e.g. Boek.BBnr).Second, we remove dangling foreign keys and duplicate rows from the dataframes by using their respective primary key. In the last phase we double check all constraints to import in the database. Unique primary keys, no dangling foreign keys. And save all dataframes in corresponding .csv files.
 
 # The resulting Table scheme is
 
@@ -61,9 +59,7 @@ Output Filename: leners.csv<br />
 
 **Name: Ontleningen**
 Primary Key: Ontlening.id<br />
-Foreign Keys: <br />
-* Leners.id
-* Exemplaren.id
+Foreign Keys: Leners.id, Exemplaren.id<br />
 Output Filename: ontleningen.csv<br />
 
 **Name: Wijken**
