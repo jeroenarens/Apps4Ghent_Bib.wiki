@@ -22,13 +22,13 @@ Most calls support a range of parameters, a list of parameters that are applicab
 Items contain descriptions that the library can lend (such as books).
 
 * **List all items** `/api/v1/items`
-* **View item with BB_number _10973629AHG_** `/api/v1/items/10973629AHG`
+* **View item with id _34_** `/api/v1/items/34`
 
 ### Item Copies
 Item copies are a physical representation of an Item, such as a physical books.
 
 * **List all item copies** `/api/v1/item-copies`
-* **View item copy with barcode _029836291010_** `/api/v1/item-copies/029836291010`
+* **View item copy with barcode _45_** `/api/v1/item-copies/45`
 
 ### Borrowers
 Borrowers are (anonymised) representations of people who borrow a book.
@@ -41,12 +41,6 @@ A _Borrowing_ records data about a _Borrower_ borrowing an _ItemCopy_ from the l
 
 * **List all borrowings** `/api/v1/borrowings`
 * **View borrowing with bid _23_** `/api/v1/borrowers/23`
-
-### Reservations
-A _Borrowing_ records data about a _Borrower_ who reserved an _ItemCopy_ from the library.
-
-* **List all reservations** `/api/v1/reservations`
-* **View borrowing with id _43_** `/api/v1/reservations/43`
 
 ## More advanced querying (used by frontend)
 In order to keep the amount of processing minimal on the frontend, also some specific API calls are provided that don't simply dump the data from the database but actually do something with it.
@@ -64,26 +58,8 @@ Secondly, for every item a `borrowings` field is provided that returns a list of
 **Parameters**
 * `from_date`: A date field in the `YYYY-MM-DD` format. When provided, only items that were borrowed from that day onward will be returned.
 * `until_date`: A date field in the `YYYY-MM-DD` format. When provided, only items that were borrowed before (and including) the given day will be returned.
-* `sector`: When given an id of a sector, only borrowings that move to the given sector will be returned.
-* *TODO*: ordering
-
-### Borrowed Items borrowings
-Because we sometimes don't need to know the actual items that were borrowed, you can also fetch a list of borrowings containing the following fields:
-* `from_library`: Contains an identifier of the library from which an item was borrowed
-* `to_sector`: Identifier of the sector to which an item was send when borrowed (eg: the sector of the house of the borrower of the book)
-* `borrowing_count`: The number of times a borrowing happened from `from_library` to `to_sector`
-
-**URL** `/api/v1/borrowed-items/borrowings`
-
-**Parameters**
-* The same list of parameters as for the _Borrowed Items_ applies.
-
-### Borrowing counts
-Sometimes we're only interested in the actual number of borrowings that happened, in this case the following URL can be used:
-
-**URL**: `/api/v1/borrowed-items/borrowings/count`
-
-This simply returns a single number contain a count of all the borrowings that apply to the given parameters.
-
-**Parameters**
-* The same list of parameter applies as for the _Borrowed Items_.
+* `to_sector`: When given an id of a sector, only borrowings that move to the given sector will be returned.
+* `from_library`: When given a branch code of a library, only borrowings that were lend from the given library will be returned.
+* `sex`: Can be either M (male) or V (female). When given, only borrowings that were lend by a borrower that was of the given sex will be shown.
+* `decade`: A year that specifies the decade (eg 1950, 1960, ...) a borrower was born. When given only borrowings of borrowers that were born in the given decade will be returned.
+* `type`: When given only borrowings of items of the given type will be counted in the results.
