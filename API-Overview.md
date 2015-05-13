@@ -24,11 +24,18 @@ Items contain descriptions that the library can lend (such as books).
 * **List all items** `/api/v1/items`
 * **View item with id _34_** `/api/v1/items/34`
 
+**Parameters**
+* Items can be filtered on pretty much any field that is available in the Django _Item_ Model (look at the `Item` class in `Apps4Ghent_Library/apps4ghent/views.py` for details).
+* `title`, `series_edition`: When filtering on title or series_edition, a simple case-insensitive search is performed.
+
 ### Item Copies
 Item copies are a physical representation of an Item, such as a physical books.
 
 * **List all item copies** `/api/v1/item-copies`
 * **View item copy with barcode _45_** `/api/v1/item-copies/45`
+
+**Parameters**
+* Item copies can be filtered on every single attribute that is available in the ItemCopy model (look at the `ItemCopy` class in `Apps4Ghent_Library/apps4ghent/views.py` for details).
 
 ### Borrowers
 Borrowers are (anonymised) representations of people who borrow a book.
@@ -36,11 +43,17 @@ Borrowers are (anonymised) representations of people who borrow a book.
 * **List all borrowers** `/api/v1/borrowers`
 * **View borrower with id _13_** `/api/v1/borrowers/13`
 
+**Parameters**
+* Borrowers can be filtered on every single attribute that is available in the Borrower model (look at the `Borrower` class in `Apps4Ghent_Library/apps4ghent/views.py` for details).
+
 ### Borrowings
 A _Borrowing_ records data about a _Borrower_ borrowing an _ItemCopy_ from the library.
 
 * **List all borrowings** `/api/v1/borrowings`
 * **View borrowing with bid _23_** `/api/v1/borrowers/23`
+
+**Parameters**
+* Borrowings can be filtered on every single attribute that is available in the Borrowing model (look at the `Borrowing` class in `Apps4Ghent_Library/apps4ghent/views.py` for details).
 
 ### Libraries
 Returns general information about a library like its (long,lat) coordinates, human-readable adres, name of the library and its _branch code_.
@@ -48,11 +61,17 @@ Returns general information about a library like its (long,lat) coordinates, hum
 * **List all libraries** `/api/v1/libraries`
 * **View library with branch code _F13_** `/api/v1/libraries/F13`
 
+**Parameters**
+* Libraries can be filtered on every single attribute that is available in the Library model (look at the `Library` class in `Apps4Ghent_Library/apps4ghent/views.py` for details).
+
 ### Sectors
 A sector contains information about a sector (Dutch: wijk) of Ghent.
 
 * **List all sectors** `/api/v1/sectors`
 * **View sector with id _32_** `/api/v1/sectors/32`
+
+**Parameters**
+* Sectors can be filtered on every single attribute that is available in the Sector model (look at the `Sector` class in `Apps4Ghent_Library/apps4ghent/views.py` for details).
 
 ## More advanced querying (used by frontend)
 In order to keep the amount of processing minimal on the frontend, also some specific API calls are provided that don't simply dump the data from the database but actually do something with it.
