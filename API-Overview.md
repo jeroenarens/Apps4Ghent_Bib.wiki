@@ -14,10 +14,10 @@ To access individual items, append the identifier (eg bid in case of Borrowings)
 
 Most calls support a range of parameters, a list of parameters that are applicable to most calls is given below. Specific parameters for specific calls are documented under the section of each resource.
 
-## Django Rest Framework Web UI
+### Django Rest Framework Web UI
 When simply visiting e.g. `/api/v1/borrowings` with a web browser, an html interface will be shown that gives a user-friendly way to browse the possibilities provided by the API. To use the API in an actual application where JSON data is expected, you need to include an `HTTP_ACCEPT header` set to `application/json` OR provide the `?format=json` GET parameter.
 
-## Pagination
+### Pagination
 Pagination is enabled by default on every call that is made to the API and is set to a default size of 100 results. Because of pagination, the actual data that is returned is embedded in another JSON object under the `results` property. Additional top-level properties that are returned are `count`, which contains the total number of entries, `next`, which contains a url to the next page, and `previous`, which contains a url to the previous page.
 
 **Pagination parameters**
