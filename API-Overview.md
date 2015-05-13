@@ -94,3 +94,17 @@ Secondly, for every item a `borrowings` field is provided that returns a list of
 * `sex`: Can be either M (male) or V (female). When given, only borrowings that were lend by a borrower that was of the given sex will be shown.
 * `decade`: A year that specifies the decade (eg 1950, 1960, ...) a borrower was born. When given only borrowings of borrowers that were born in the given decade will be returned.
 * `type`: When given only borrowings of items of the given type will be counted in the results.
+
+**Examples** 
+* Count the number of borrowings between every (library, sector) pair that were loaned after 03/10/2010  by male borrowers: `/api/v1/borrowed-items?from_date=2010-10-03&sex=M`
+
+### Borrowing count per Item
+This API was made to easily count the number of times a specific item was loaned. Using additional parameters, these counts can be filtered on e.g. properties of the borrowers or the book.
+
+**URL** `/api/v1/items/borrowing-count`
+
+**Parameters**
+* The same set of parameters mentioned in _Borrowed Items_ applies here.
+
+**Examples** 
+* Count the number of times each item was loaned from the _Hoofdbibliotheek_ (has branch code _HB_) by a borrower born in the sixties: `/api/v1/borrowed-items?decade=1960&from_library=HB`
