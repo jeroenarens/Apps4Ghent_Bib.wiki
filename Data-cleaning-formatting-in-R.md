@@ -31,10 +31,19 @@ Our original input files are, povided in the folder `original_data`:
 * verwijderdeexemplaren.csv
 * wijken.csv
 
-#Summary of R script
-To run an R script there's plenty information on the web.
-For example: _http://cran.r-project.org/doc/contrib/Lemon-kickstart/kr_scrpt.html_
-_what it does_
+#Summary of the process in R
+For the commands in R and how to run a script I refer to [R project](http://www.r-project.org/).
+Or a visual tool can be used like RStudio.
+
+In the first phase we load all necessary .csv files into dataframes and format the column headers in by using the dimension (class) they belong (e.g. Boek.BBnr).
+
+second
+We denormalise the "Wijken" data, for field area and population
+
+The third phase we remove dangling foreign keys from all the dataframes.
+
+The third phase we remove all duplicate rows from dataframe by using the primary key.
+
 
 # The resulting Table scheme is
 
