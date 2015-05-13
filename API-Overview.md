@@ -42,6 +42,18 @@ A _Borrowing_ records data about a _Borrower_ borrowing an _ItemCopy_ from the l
 * **List all borrowings** `/api/v1/borrowings`
 * **View borrowing with bid _23_** `/api/v1/borrowers/23`
 
+### Libraries
+Returns general information about a library like its (long,lat) coordinates, human-readable adres, name of the library and its _branch code_.
+
+* **List all libraries** `/api/v1/libraries`
+* **View library with branch code _F13_** `/api/v1/libraries/F13`
+
+### Sectors
+A sector contains information about a sector (Dutch: wijk) of Ghent.
+
+* **List all sectors** `/api/v1/sectors`
+* **View sector with id _32_** `/api/v1/sectors/32`
+
 ## More advanced querying (used by frontend)
 In order to keep the amount of processing minimal on the frontend, also some specific API calls are provided that don't simply dump the data from the database but actually do something with it.
 
