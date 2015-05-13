@@ -34,7 +34,7 @@ Our original input files are povided in the folder _original_data_:
 #Summary of the process in R
 For the commands in R and how to run a script I refer to [R project](http://www.r-project.org/) or a visual tool like [RStudio](http://www.rstudio.com/).
 
-About the R script itself, _bibdataclean.R_.<br />
+The script, _bibdataclean.R_, is well documented, there's comments for all used commands.<br />
 In the initial phase we load  and combine all necessary .csv files into dataframes and format the column headers by using the dimension (class) they belong to(e.g. Boek.BBnr). Second, we remove dangling foreign keys and duplicate rows from the dataframes by using their respective primary key. In the last phase we double check all constraints to import in the database. Namely unique primary keys and no dangling foreign keys. In the end we save all dataframes in their corresponding .csv files (reflecting the database tables).
 
 # The resulting Table scheme
