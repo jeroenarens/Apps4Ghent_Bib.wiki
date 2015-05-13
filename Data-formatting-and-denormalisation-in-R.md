@@ -1,4 +1,7 @@
-Our original input files are, povided in the folder original_data:
+
+# Input
+
+Our original input files are, povided in the folder `original_data`:
 beschrijvingPIPE-utf8.csv
 bibliotheekuitleningen.csv
 exemplaren.csv
@@ -28,10 +31,9 @@ sectors_area_population.txt
 verwijderdeexemplaren.csv
 wijken.csv
 
-The resulting Table scheme is
+# The resulting Table scheme is
 
 Name: Boeken
 Primary Key:
 Foreign Keys: 
 Output Filename: boeken.csv
-
