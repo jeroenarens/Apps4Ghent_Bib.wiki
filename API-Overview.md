@@ -77,7 +77,7 @@ A sector contains information about a sector (Dutch: wijk) of Ghent.
 In order to keep the amount of processing minimal on the frontend, also some specific API calls are provided that don't simply dump the data from the database but actually do something with it.
 
 ### Borrowed Items 
-_Borrowed Items_ will only return _Item_S that were at least borrowed once. To make it easier for the frontend, lots of querying parameters will be provided.
+_Borrowed Items_ will only return _Items_ that were at least borrowed once. To make it easier for the frontend, lots of querying parameters will be provided.
 
 Secondly, for every item a `borrowings` field is provided that returns a list of `Borrowing`S containing the following fields:
 * `from_library`: Contains an identifier of the library from which this book was borrowed
