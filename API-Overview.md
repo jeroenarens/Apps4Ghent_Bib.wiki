@@ -112,5 +112,7 @@ This API was made to easily count the number of times a specific item was loaned
 ### Count the number of borrowers per sector
 An API endpoint is provided to count the number of borrowers that are present in a given sector. Using additional parameters, only borrowers that fit a certain profile will be counted.
 
+**URL** `/api/v1/borrowers/count`
+
 **Parameters**
 * Borrower counts can be filtered on every single attribute that is available in the Borrower model (look at the `Borrower` class in `Apps4Ghent_Library/apps4ghent/views.py` for details).
